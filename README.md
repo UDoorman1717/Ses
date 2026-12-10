@@ -1,2 +1,3 @@
 # Ses
-:D
+
+-Bir ingilizce kelime çalışma platformu! :D
